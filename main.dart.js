@@ -40757,7 +40757,7 @@ if(o<p){j=i.v6(o)
 if(r.$2(a,j)>0){s[b]=j
 b=o}}s[b]=a}}
 A.vQ.prototype={
-ap(){var s=A.d(["Jakarta","London","Tokyo","New York","Paris","Mekkah","Moscow","Sydney","Cairo","Berlin"],t.s)
+ap(){var s=A.d(["Jakarta","London","Tokyo","New York","Paris","CyprusMekkah","Moscow","Sydney","Cairo","Berlin","Hongkong","Brazil","Saudi Arabia"],t.s)
 return new A.NL(s,new A.LC(B.y0,$.aq()))}}
 A.NL.prototype={
 aC(){var s=this
@@ -40814,7 +40814,7 @@ o=A.dV("INFORMASI GEOGRAFI",j,j,j,A.cK(j,j,B.fc,j,j,j,j,j,j,j,j,12,j,j,j,j,j,!0,
 n=A.ao5(A.d([k.HX("LAT",B.d.k(k.Q)),A.fL(j,j,10),k.HX("LON",B.d.k(k.as))],g),B.jF)
 m=A.fL(j,40,j)
 l=A.dV("CUACA KOTA BESAR DUNIA",j,j,j,A.cK(j,j,B.k,j,j,j,j,j,j,j,j,j,j,j,B.cp,j,j,!0,j,j,j,j,j,j,j,j),j,j)
-return new A.yP(A.rN(B.dC,A.d([i,h,A.aEq(new A.KT(A.G9(A.d([f,new A.es(B.m2,new A.zW(k.CW,c,B.N7,e,B.Mh,B.Mi,new A.aeD(k),!0,j),j),d,b,s,r,q,p,o,n,m,new A.kS(B.i_,j,j,new A.es(new A.b5(20,0,0,10),l,j),j),A.l0(new A.In(new A.aar(new A.aeE(k),10,!0,!0,!0,j),new A.b5(10,0,10,0),B.aL,!1,j,j,j,!1,j,10,B.at,j,j,B.a2,B.aw,j),B.F,j,j,150,j,j,j),A.fL(j,50,j)],g),B.bo,B.c7,B.em),j),!0)],g),B.a2,B.dl),j)},
+return new A.yP(A.rN(B.dC,A.d([i,h,A.aEq(new A.KT(A.G9(A.d([f,new A.es(B.m2,new A.zW(k.CW,c,B.N7,e,B.Mh,B.Mi,new A.aeD(k),!0,j),j),d,b,s,r,q,p,o,n,m,new A.kS(B.i_,j,j,new A.es(new A.b5(20,0,0,10),l,j),j),A.l0(new A.In(new A.aar(new A.aeE(k),13,!0,!0,!0,j),new A.b5(10,0,10,0),B.aL,!1,j,j,j,!1,j,13,B.at,j,j,B.a2,B.aw,j),B.F,j,j,150,j,j,j),A.fL(j,50,j)],g),B.bo,B.c7,B.em),j),!0)],g),B.a2,B.dl),j)},
 G8(a,b,c){var s=null
 return A.G9(A.d([A.a0V(a,B.k,s,20),A.dV(b,s,s,s,A.cK(s,s,B.fc,s,s,s,s,s,s,s,s,10,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s),A.dV(c,s,s,s,A.cK(s,s,B.k,s,s,s,s,s,s,s,s,s,s,s,B.cp,s,s,!0,s,s,s,s,s,s,s,s),s,s)],t.J),B.bo,B.c7,B.em)},
 HX(a,b){var s=null,r=A.at(B.d.aD(25.5),B.k.C()>>>16&255,B.k.C()>>>8&255,B.k.C()&255),q=A.kV(10)
